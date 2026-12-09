@@ -2,5 +2,8 @@
   "interstitials": true,
   "firstAfterSeconds": 900,
   "firstDayLevels": 10,
-  "battlesApart": 3
+  "battlesApart": 5,
+  "startDay": 3,
+  "perDay": 1,
+  "dayBattles": 5
 }
