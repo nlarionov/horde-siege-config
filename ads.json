@@ -2,5 +2,5 @@
   "interstitials": true,
   "firstAfterSeconds": 900,
   "firstDayLevels": 10,
-  "battlesApart": 3
+  "battlesApart": 4
 }
